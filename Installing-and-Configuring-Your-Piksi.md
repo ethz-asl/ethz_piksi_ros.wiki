@@ -13,11 +13,11 @@ Each parameter name is followed by the name of its section in parenthesis. These
 **Remember to press "Save to Flash" to write the settings to Piksi Flash memory.**
 
 ## Rover: Hardware & Firmware
-  * [Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
-  * [Piksi Multi - Firmware  v1.1.27](TODO)
-  * ~~[Piksi V2](TODO)~~
+  * [Rover Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
+  * [Rover Piksi Multi - Firmware  v1.1.27](TODO)
+  * ~~[Rover Piksi V2](TODO)~~
 
 ## Base Station: Hardware & Firmware
-  * [Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
-  * [Piksi Multi - Firmware  v1.1.27](TODO)
-  * ~~[Piksi V2](TODO)~~
+  * [Base Station Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
+  * [Base Station Piksi Multi - Firmware  v1.1.27](TODO)
+  * ~~[Base Station Piksi V2](TODO)~~
