@@ -19,5 +19,5 @@ Each parameter name is followed by the name of its section in parenthesis. These
 
 ## Base Station: Hardware & Firmware
   * [Base Station Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.2.14)  {<-- LATEST!}
-  * [Base Station Piksi Multi - Firmware  v1.1.27](TODO)
+  * [Base Station Piksi Multi - Firmware  v1.1.27](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.1.27)
   * ~~[Base Station Piksi V2](TODO)~~
