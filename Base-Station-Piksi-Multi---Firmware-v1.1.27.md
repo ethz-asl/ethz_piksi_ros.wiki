@@ -9,12 +9,12 @@ The following tables shows only the parameters that are **different** form the d
 
 | Parameter (Section Name)                       | Value       | Description                              |
 |----------------------------------------------- |-------------|------------------------------------------|
-|`sbp.obs msg max size`                          | 254         |do not split serial messages.             |
-|`solution.output every n obs`                   | 1           |use max rate to send corrections.         |
-|`broadcast.surveyed position`                   | True        |send out surveyed position.               |
-|`uart0.enabled sbp messages`                    | 72,74,65535 |send corrections over Xbee.               |
+|`sbp.obs_msg_max_size`                          | 254         |do not split serial messages.             |
+|`solution.output_every_n_obs`                   | 1           |use max rate to send corrections.         |
+|`broadcast.surveyed_position`                   | True        |send out surveyed position.               |
+|`uart0.enabled_sbp_messages`                    | 72,74,65535 |send corrections over Xbee.               |
 |`uart0.baudrate`                                | 115200      |baudrate Xbee.                            |
-|`uart1.enabled sbp messages`                    |(empty field)|forward everything to on-board PC.        |
+|`uart1.enabled_sbp_messages`                    |(empty field)|forward everything to on-board PC.        |
 |`uart1.baudrate`                                | 230400      |baudrate connection with on-board PC.     |   
 
 
