@@ -14,7 +14,7 @@ Each parameter name is followed by the name of its section in parenthesis. These
 
 ## Rover: Hardware & Firmware
   * [Rover Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi---Firmware-v1.2.14)  {<-- LATEST!}
-  * [Rover Piksi Multi - Firmware  v1.1.27](TODO)
+  * [Rover Piksi Multi - Firmware  v1.1.27](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi---Firmware-v1.1.27)
   * ~~[Rover Piksi V2](TODO)~~
 
 ## Base Station: Hardware & Firmware
