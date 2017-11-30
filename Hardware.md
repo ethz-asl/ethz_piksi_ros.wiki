@@ -93,7 +93,7 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 
 # Xbee Configuration
 Get familiar with Xbee configuration by reading the (short) wiki page in [Xbee page](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Xbee).
-You can use an evaluation XBee board to program your devices . It looks like [this](https://github.com/ethz-asl/mav_rtk_gps/files/904847/xbibudev_referenceguide.pdf) (do not plug P8 with a jumper!).
+You can use an evaluation XBee board to program your devices . It looks like [this](https://github.com/ethz-asl/ethz_piksi_ros/files/1518439/xbibudev_referenceguide.pdf) (do not plug P8 with a jumper!).
 
 Ready for use configurations, tested successfully in MBZIRC 2017 and ERL 2017, are available in [xbee folder](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/utils/xbee).
 Use [XCTU](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu) to connect to your Xbee and load these configurations.
