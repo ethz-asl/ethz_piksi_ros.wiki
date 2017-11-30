@@ -6,7 +6,7 @@
 # Piksi Console
 Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console): binaries for Linux are available, use them ;)
 
-# Settings (Piksi Multi)
+# Settings
 Plug Piksi in your PC and use Piksi Console to set (**only once**) the following settings.
 Each parameter name is followed by the name of its section in parenthesis. These settings can be changed in the "Settings" tab of Piksi Console. 
 
