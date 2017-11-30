@@ -1,0 +1,23 @@
+# ROS Driver
+**WARNING: install __ONLY ONE__ ROS driver, depending of which Hardware version you are using**:
+ * [Piksi Multi](TODO)
+ * [~~Piksi V2~~](TODO) (NOT supported anymore!).
+
+# Piksi Console
+Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console): binaries for Linux are available, use them ;)
+
+# Settings (Piksi Multi)
+Plug Piksi in your PC and use Piksi Console to set (**only once**) the following settings.
+Each parameter name is followed by the name of its section in parenthesis. These settings can be changed in the "Settings" tab of Piksi Console. 
+
+**Remember to press "Save to Flash" to write the settings to Piksi Flash memory.**
+
+## Rover: Hardware & Firmware
+  * [Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
+  * [Piksi Multi - Firmware  v1.1.27](TODO)
+  * ~~[Piksi V2](TODO)~~
+
+## Base Station: Hardware & Firmware
+  * [Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
+  * [Piksi Multi - Firmware  v1.1.27](TODO)
+  * ~~[Piksi V2](TODO)~~
