@@ -5,7 +5,7 @@ Choose the appropriate section, based on which system you are setting up:
 * [Piksi Multi FTDI Cable](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware#piksi-multi-ftdi-cable)
 # Rover
 ## Hardware (with Piksi Multi)
-* Piksi receiver Multi with [FTDI calbe](https://cloud.githubusercontent.com/assets/5328930/24745681/c939fc5a-1ab6-11e7-803c-3ca9757c8375.png).
+* Piksi receiver Multi with [FTDI calbe](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware#piksi-multi-ftdi-cable).
 * Antenna "Tallysman TW3870E ".
 * Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple rovers with RTK)
 * SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi)
