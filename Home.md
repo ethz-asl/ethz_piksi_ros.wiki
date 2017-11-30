@@ -18,6 +18,6 @@ We support only Piksi Multi drivers and will **NOT** update ROS driver for V2.3 
 
 **Good To Know**:
  * [Corrections Over WiFi](TODO)
- * [Xbee](TODO)
+ * [Xbee](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Xbee)
 
 
