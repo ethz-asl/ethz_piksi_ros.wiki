@@ -8,11 +8,11 @@ The following tables shows only the parameters that are **different** form the d
 
 | Parameter (Section Name)                       | Value       | Description                              |
 |----------------------------------------------- |-------------|------------------------------------------|
-|`uart_uarta.sbp message mask`                   | 0           |do not send anything over Xbee.           |
-|`uart_uarta.configure telemetry radio on boot`  | False       |do not configure radio on uart A.         |
+|`uart_uarta.sbp_message_mask`                   | 0           |do not send anything over Xbee.           |
+|`uart_uarta.configure_telemetry_radio_on_boot`  | False       |do not configure radio on uart A.         |
 |`uart_uarta.baudrate`                           | 115200      |baudrate Xbee.                            |
-|`uart_uartb.sbp message mask`                   | 65535       |send every message to the on-board PC.    |
-|`uart_uartb.configure telemetry radio on boot`  | False       |do not configure radio on uart B.         |
+|`uart_uartb.sbp_message_mask`                   | 65535       |send every message to the on-board PC.    |
+|`uart_uartb.configure_telemetry_radio_on_boot`  | False       |do not configure radio on uart B.         |
 |`uart_uartb.baudrate `                          | 460800      |baudrate connection with on-board PC.     |
 
 **Once you change `uart1.baudrate` then you will have to close and open the console again and used the new badrate: 460800.**
