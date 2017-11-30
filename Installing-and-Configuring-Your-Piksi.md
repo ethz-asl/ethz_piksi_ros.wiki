@@ -1,7 +1,7 @@
 # ROS Driver
 **WARNING: install __ONLY ONE__ ROS driver, depending of which Hardware version you are using**:
- * [Piksi Multi](TODO)
- * [~~Piksi V2~~](TODO) (NOT supported anymore!).
+ * [Piksi Multi](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#installation-and-configuration)
+ * [~~Piksi V2~~](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_v2_rtk_ros#installation-and-configuration) (NOT supported anymore!).
 
 # Piksi Console
 Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console): binaries for Linux are available, use them ;)
