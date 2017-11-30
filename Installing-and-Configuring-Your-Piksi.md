@@ -18,6 +18,6 @@ Each parameter name is followed by the name of its section in parenthesis. These
   * ~~[Rover Piksi V2 - STM v0.21 && NAP v0.16](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-V2---STM-v0.21-&&-NAP-v0.16)~~
 
 ## Base Station: Hardware & Firmware
-  * [Base Station Piksi Multi - Firmware  v1.2.14](TODO)  {<-- LATEST!}
+  * [Base Station Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.2.14)  {<-- LATEST!}
   * [Base Station Piksi Multi - Firmware  v1.1.27](TODO)
   * ~~[Base Station Piksi V2](TODO)~~
