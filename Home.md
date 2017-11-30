@@ -12,8 +12,8 @@ We support only Piksi Multi drivers and will **NOT** update ROS driver for V2.3 
 
 
 **Getting Started with Physical System**:
- * [Hardware](TODO)
- * [Installing and Configuring Piksi](TODO)
+ * [Hardware](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware)
+ * [Installing and Configuring Piksi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Installing-and-Configuring-Your-Piksi)
  * [Testing Outdoors](TODO)
 
 **Good To Know**:
