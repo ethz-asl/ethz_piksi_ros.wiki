@@ -17,7 +17,7 @@ We support only Piksi Multi drivers and will **no longer** update the ROS driver
  * [Testing Outdoors](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Testing-Outdoors)
 
 **Good To Know**:
- * [Corrections Over WiFi](TODO)
+ * [Corrections Over WiFi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Corrections-Over-WiFi)
  * [Xbee](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Xbee)
 
 
