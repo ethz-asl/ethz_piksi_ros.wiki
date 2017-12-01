@@ -4,7 +4,7 @@
  * [~~Piksi V2~~](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_v2_rtk_ros#installation-and-configuration) (NOT supported anymore!).
 
 # Piksi Console
-Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console): binaries for Linux are available, use them ;)
+Check [installing piksi console](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console): binaries for Linux are available, use them ;)
 
 # Settings
 Plug Piksi in your PC and use Piksi Console to set (**only once**) the following settings.
