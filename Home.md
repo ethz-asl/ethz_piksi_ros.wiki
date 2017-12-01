@@ -1,9 +1,9 @@
 Welcome to the ethz_piksi_ros wiki!
 
-This wiki will show you how to set up hardware and software to use an RTK GPS receiver in ROS, the Robot Operating System.
+This wiki will show you how to set up hardware and software to use a Piksi Multi as an RTK GPS receiver with [ROS](www.ros.org).
 
-**Beware that there are two hardware versions**: [V2](http://docs.swiftnav.com/pdfs/piksi_datasheet_v2.3.1.pdf) and [Multi](https://www.swiftnav.com/piksi-multi). Piksi v2.3.1 was discontinued April 1st, 2017.
-We support only Piksi Multi drivers and will **NOT** update ROS driver for V2.3 anymore.
+**Beware that there are two hardware versions**: [V2](http://docs.swiftnav.com/pdfs/piksi_datasheet_v2.3.1.pdf) and [Multi](https://www.swiftnav.com/piksi-multi). Piksi v2.3.1 (V2) was discontinued on April 1st, 2017.
+We support only Piksi Multi drivers and will **no longer** update the ROS driver for V2.
 
 **Getting Started**:
 * [Piksi Multi Wiki](https://support.swiftnav.com/customer/en/portal/topics/961591-piksi-multi/articles)
