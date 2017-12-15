@@ -9,7 +9,7 @@ The following tables shows only the parameters that are **different** form the d
 
 | Parameter (Section Name)                       | Value       | Description                              |
 |----------------------------------------------- |-------------|------------------------------------------|
-|`surveyed_position.broadcast`                   | False       |do not survey a 'base station' position   |
+|`surveyed_position.broadcast`                   | False       |do not survey a 'base station' position.  |
 |`uart0.enabled_sbp_messages`                    | 0           |do not send anything over Xbee.           |
 |`uart0.baudrate`                                | 115200      |baudrate Xbee.                            |
 |`uart1.baudrate`                                | 230400      |baudrate connection with on-board PC.     |
