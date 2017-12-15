@@ -7,10 +7,11 @@ Each parameter "XXX.YYY" is located in the "Settings" tab of Swiftnav console, i
 
 The following tables shows only the parameters that are **different** form the default ones, i.e. the ones you need to change!
 
-| Parameter (Section Name)                       | Value       | Description                              |
-|----------------------------------------------- |-------------|------------------------------------------|
-|`uart0.baudrate`                                | 115200      |baudrate Xbee.                            |
-|`uart1.baudrate`                                | 230400      |baudrate connection with on-board PC.     |
+| Parameter (Section Name)                       | Value       | Description                               |
+|----------------------------------------------- |-------------|-------------------------------------------|
+|`surveyed_position.broadcast`                   | True        |Broadcast surveyed 'base station' position.|
+|`uart0.baudrate`                                | 115200      |baudrate Xbee.                             |
+|`uart1.baudrate`                                | 230400      |baudrate connection with on-board PC.      |
 
 
 **Once you change `uart1.baudrate` then you will have to close and open the console again and used the new badrate: 230400.**
