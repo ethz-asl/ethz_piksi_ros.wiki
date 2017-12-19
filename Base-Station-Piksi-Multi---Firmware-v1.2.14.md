@@ -14,4 +14,4 @@ The following tables shows only the parameters that are **different** form the d
 |`uart1.baudrate`                                | 230400      |baudrate connection with on-board PC.      |
 
 
-**Once you change `uart1.baudrate` then you will have to close and open the console again and used the new badrate: 230400.**
+**Once you change `uart1.baudrate` then you will have to close and open the console again and used the new badrate: 230400.** At this point you should go again to the 'Settings' tab and save to flash, to make sure the new baud rate is correctly set.
