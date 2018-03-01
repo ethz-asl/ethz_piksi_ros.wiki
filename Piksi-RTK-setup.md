@@ -19,8 +19,7 @@ Thereby it is organized the following way:
 | *Product* | Piksi Multi GNSS Module  | TW3870E | - |
 | *Datasheet* | [Datasheet](https://docs.google.com/spreadsheets/d/15BuRP-qEbETppCMlUB7-F0srkmGi4xG1pQqEFO9HACA/edit#gid=0)  | [Datasheet](http://www.tallysman.com/wp-content/uploads/TW3870E-TW3872E_Datasheet_rev1_5.pdf) | - |
 | *Reseller* | [SwiftNav](https://www.swiftnav.com/store/gnss-sensor-volume-orders/piksi-multi-gnss-module) (Single Module) <br> [SwiftNav](https://www.swiftnav.com/store/accessories-and-receiver-packs/piksi-multi-gnss-receiver-pack) (Receiver pack) | [Tallysman](http://www.tallysman.com/index.php/gnss/distributors/europe/#Switzerland) | - |
-| *Notes* | - | Cable length and plug can be specified upon ordering | Plugged to Piksi Multi's 20-pin connector <br> Offers the following interfaces: 2x UART, 1x USB 2.0, Power <br>
-**NOTE** if you do not want to build a custom PCB, you could use [this](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-Multi-FTDI-Cable) solution |
+| *Notes* | - | Cable length and plug can be specified upon ordering | Plugged to Piksi Multi's 20-pin connector <br> Offers the following interfaces: 2x UART, 1x USB 2.0, Power <br> (NOTE: if you do not want to build a custom PCB, you could use [this](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-Multi-FTDI-Cable) solution) |
 
 |   | RF Module | RF Adapter Board | Dipole Antenna |
 | --- | --- | --- | --- |
@@ -42,8 +41,7 @@ Thereby it is organized the following way:
 | *Product* | Piksi Multi GNSS Module  | Mini Survey Antenna GPS500 | - | UP-CHT01-A10-0464 |
 | *Datasheet* | [Datasheet](https://docs.google.com/spreadsheets/d/15BuRP-qEbETppCMlUB7-F0srkmGi4xG1pQqEFO9HACA/edit#gid=0)  | [Datasheet](http://downloads.swiftnav.com/documents/antennas/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.0.1.pdf) | - | [Datasheet](https://www.mouser.com/ds/2/826/UP-CHT01%20manual%202nd%20Ed-1100434.pdf) |
 | *Reseller* | [SwiftNav](https://www.swiftnav.com/store/gnss-sensor-volume-orders/piksi-multi-gnss-module) (Single Module) <br> [SwiftNav](https://www.swiftnav.com/store/accessories-and-receiver-packs/piksi-multi-gnss-receiver-pack) (Receiver pack) | [SwiftNav](https://www.swiftnav.com/store/accessories-and-receiver-packs/gnss-antenna-pack) (Antenna pack) | - | [UpShop](https://up-shop.org/up-boards/43-up-board-4b-32-gb-emmc-memory.html) ($ 129.00) <br> [Mouser](https://www.mouser.de/ProductDetail/AAEON-UP/UP-CHT01-A10-0464?qs=sGAEpiMZZMspCjQQiuQ1fGdkAG55gAhW5vrCHVVPKvngUCTAIh8gmA==) (CHF 156.92) |
-| *Notes* | - | - | Plugged to Piksi Multi's 20-pin connector <br> Offers the following interfaces: 2x UART, 1x USB 2.0, Power  <br>
-**NOTE** if you do not want to build a custom PCB, you could use [this](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-Multi-FTDI-Cable) solution | Computer to run the [ethz_piksi_ros](https://github.com/ethz-asl/ethz_piksi_ros) driver |
+| *Notes* | - | - | Plugged to Piksi Multi's 20-pin connector <br> Offers the following interfaces: 2x UART, 1x USB 2.0, Power  <br> (NOTE: if you do not want to build a custom PCB, you could use [this](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-Multi-FTDI-Cable) solution) | Computer to run the [ethz_piksi_ros](https://github.com/ethz-asl/ethz_piksi_ros) driver |
 
 |   | RF Module | RF Adapter Board | Dipole Antenna |
 | --- | --- | --- | --- |
