@@ -14,10 +14,10 @@ Choose the appropriate section, based on which system you are setting up:
 ## Hardware (OLD version with Piksi V2.3 - Prefer Piksi Multi!)
 (Prefer Piksi Multi!)
 
-* ~~Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)~~.
-* ~~GPS Antenna "ANT-GPS-SH-MX", received with Piksi evaluation kit~~
-* ~~Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple rovers with RTK).~~
-* ~~SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi).~~
+* Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**).
+* GPS Antenna "ANT-GPS-SH-MX", received with Piksi evaluation kit.
+* Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple rovers with RTK).
+* SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi).
 
 (Prefer Piksi Multi!)
 
@@ -52,11 +52,11 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 ## Hardware (OLD version with Piksi V2.3 - Prefer Piksi Multi!)
 (Prefer Piksi Multi!)
 
-* ~~Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)~~
-* ~~GPS Antenna "TW3100 Permanent Mount GPS L1 Antenna"~~
-* ~~Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple rovers with RTK)~~
-* ~~SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi)~~
-* ~~Upboard.~~
+* Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**).
+* GPS Antenna "TW3100 Permanent Mount GPS L1 Antenna".
+* Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple rovers with RTK).
+* SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi).
+* Upboard.
 
 (Prefer Piksi Multi!)
 
