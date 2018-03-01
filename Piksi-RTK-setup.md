@@ -14,6 +14,7 @@ Thereby it is organized the following way:
 ### Components
 |   | RTK Module | GPS Antenna | Custom PCB |
 | --- | --- | --- | --- |
+| *Image* | ![rtk_module](https://user-images.githubusercontent.com/15651057/36846827-767b498e-1d5c-11e8-8f74-fcf5efcc8777.png) | ![gps_antenna](https://user-images.githubusercontent.com/15651057/36846823-72def28a-1d5c-11e8-9e64-91227c074e1c.png) | ![custom_pcb](https://user-images.githubusercontent.com/15651057/36846865-a869ea40-1d5c-11e8-99cd-f51ceddcf6fd.png) |
 | *Name* | Piksi Multi | Tallysman patch antenna | Custom PCB |
 | *Product* | Piksi Multi GNSS Module  | TW3870E | - |
 | *Datasheet* | [Datasheet](https://docs.google.com/spreadsheets/d/15BuRP-qEbETppCMlUB7-F0srkmGi4xG1pQqEFO9HACA/edit#gid=0)  | [Datasheet](http://www.tallysman.com/wp-content/uploads/TW3870E-TW3872E_Datasheet_rev1_5.pdf) | - |
@@ -22,6 +23,7 @@ Thereby it is organized the following way:
 
 |   | RF Module | RF Adapter Board | Dipole Antenna |
 | --- | --- | --- | --- |
+| *Image* | ![rf_module](https://user-images.githubusercontent.com/15651057/36846837-802aba32-1d5c-11e8-8f29-5a45dbefba0a.png) | ![rf_adapter_board](https://user-images.githubusercontent.com/15651057/36846832-7a3b6af4-1d5c-11e8-9e25-f961797d8a29.png) | ![dipole_antenna](https://user-images.githubusercontent.com/15651057/36846891-c1bbb582-1d5c-11e8-8661-f582e0760537.png) |
 | *Name* | XBee | SparkFun | 2.4GHz 2.3dBi hinged dipole antenna |
 | *Product* | XBee Pro S2C | SparkFun XBee Explorer Regulated | GW.11.A153 |
 | *Datasheet* | [Datasheet](https://www.digi.com/pdf/ds_xbee-s2c-802-15-4.pdf) | [Datasheet](https://cdn.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Regulated-v14.pdf) | [Datasheet](http://www.taoglas.com/wp-content/uploads/2015/08/GW.11.A153.pdf) |
@@ -34,6 +36,7 @@ Thereby it is organized the following way:
 ### Components
 |   | RTK Module | GPS Antenna | Custom PCB | Processing Unit |
 | --- | --- | --- | --- | --- |
+| *Image* | ![rtk_module](https://user-images.githubusercontent.com/15651057/36846827-767b498e-1d5c-11e8-8f74-fcf5efcc8777.png) | ![gps_survey_antenna](https://user-images.githubusercontent.com/15651057/36846815-6fb907a8-1d5c-11e8-882f-d8f827bf5318.png) | ![custom_pcb](https://user-images.githubusercontent.com/15651057/36846865-a869ea40-1d5c-11e8-99cd-f51ceddcf6fd.png) | ![processing_unit](https://user-images.githubusercontent.com/15651057/36846833-7c71e7ee-1d5c-11e8-967e-456d2e4ea4a1.png) |
 | *Name* | Piksi Multi | GPS Survey Antenna | Custom PCB | Maker board |
 | *Product* | Piksi Multi GNSS Module  | Mini Survey Antenna GPS500 | - | UP-CHT01-A10-0464 |
 | *Datasheet* | [Datasheet](https://docs.google.com/spreadsheets/d/15BuRP-qEbETppCMlUB7-F0srkmGi4xG1pQqEFO9HACA/edit#gid=0)  | [Datasheet](http://downloads.swiftnav.com/documents/antennas/SwiftNav%20Mini%20Survey%20Antenna%20GPS500%20Specifications%20v1.0.1.pdf) | - | [Datasheet](https://www.mouser.com/ds/2/826/UP-CHT01%20manual%202nd%20Ed-1100434.pdf) |
@@ -42,6 +45,7 @@ Thereby it is organized the following way:
 
 |   | RF Module | RF Adapter Board | Dipole Antenna |
 | --- | --- | --- | --- |
+| *Image* | ![rf_module](https://user-images.githubusercontent.com/15651057/36846837-802aba32-1d5c-11e8-8f29-5a45dbefba0a.png) | ![rf_adapter_board](https://user-images.githubusercontent.com/15651057/36846832-7a3b6af4-1d5c-11e8-9e25-f961797d8a29.png) | ![dipole_antenna](https://user-images.githubusercontent.com/15651057/36846891-c1bbb582-1d5c-11e8-8661-f582e0760537.png) |
 | *Name* | XBee | SparkFun | 2.4GHz 2.3dBi hinged dipole antenna |
 | *Product* | XBee Pro S2C | SparkFun XBee Explorer Regulated | GW.11.A153 |
 | *Datasheet* | [Datasheet](https://www.digi.com/pdf/ds_xbee-s2c-802-15-4.pdf) | [Datasheet](https://cdn.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Regulated-v14.pdf) | [Datasheet](http://www.taoglas.com/wp-content/uploads/2015/08/GW.11.A153.pdf) |
