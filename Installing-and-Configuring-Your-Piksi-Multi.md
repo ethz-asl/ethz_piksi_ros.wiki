@@ -5,7 +5,7 @@
 Check [installing piksi console](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console): binaries for Linux are available, use them ;)
 
 # Which Piksi Firmware Should I Use?
- [Piksi Multi](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#installation-and-configuration): Please check [Firmware and SBP Lib Version](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#firmware-and-sbp-lib-version).
+Please check [Firmware and SBP Lib Version](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#firmware-and-sbp-lib-version).
 
 # Settings
 Plug Piksi in your PC and use Piksi Console to set (**only once**) the following settings.
