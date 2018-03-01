@@ -1,12 +1,12 @@
 # Piksi RTK example setup
 An overview of an example Piksi GPS RTK setup for the rover and base station is presented.
 Thereby it is organized the following way:
-* **Rover**
-  * **Graphical overview**: a schematic overview of the different components and how they are connected.
-  * **Components**: A table containing detailed information about the individual components such as datasheets or reseller info.
-* **Base Station**
-  * **Graphical overview**: a schematic overview of the different components and how they are connected.
-  * **Components**: A table containing detailed information about the individual components such as datasheets or reseller info.
+* [Rover](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup#rover)
+  * [Graphical overview](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup#graphical-overview): a schematic overview of the different components and how they are connected.
+  * [Components](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup#components): A table containing detailed information about the individual components such as datasheets or reseller info.
+* [Base Station](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup#base-station)
+  * [Graphical overview](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup#graphical-overview-1): a schematic overview of the different components and how they are connected.
+  * [Components](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup#components-1): A table containing detailed information about the individual components such as datasheets or reseller info.
 ###
 ## Rover
 ### Graphical overview
