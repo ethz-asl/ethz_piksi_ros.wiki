@@ -2,7 +2,7 @@
 Check page [Piksi RTK setup](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Piksi-RTK-setup).
 
 # Connections
- * Prefer UART connection over USB, especially on the robots with moving parts. This could easily solve a "Piksi disconnected" problem that occurs often if USB port is used to connect Piksi and the on-board PC. Look for Piksi Datasheet in the main [Wiki Page](http://docs.swiftnav.com/wiki/Main_Page).
+Prefer UART connection over USB, especially on the robots with moving parts. This could easily solve a "Piksi disconnected" problem that occurs often if USB port is used to connect Piksi and the on-board PC. Look for Piksi Datasheet in the main [Wiki Page](http://docs.swiftnav.com/wiki/Main_Page).
 
 # Xbee Configuration
 Get familiar with Xbee configuration by reading the (short) wiki page in [Xbee page](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Xbee).
