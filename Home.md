@@ -8,16 +8,19 @@ We support only Piksi Multi drivers and will **no longer** update the ROS driver
 **Getting Started**:
 * [Piksi Multi Wiki](https://support.swiftnav.com/customer/en/portal/topics/961591-piksi-multi/articles)
 * [Understanding GPS RTK Technology](http://support.swiftnav.com/customer/en/portal/articles/2492803-understanding-gps-rtk-technology)
-* ~~[Piksi V2 Wiki](http://docs.swiftnav.com/wiki/Main_Page)~~ (discontinued, prefer Piki Multi)
 
 
 **Getting Started with Physical System**:
- * [Hardware](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware)
- * [Installing and Configuring Piksi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Installing-and-Configuring-Your-Piksi)
+ * [Hardware Piksi Multi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware)
+ * [Installing and Configuring Piksi Multi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Installing-and-Configuring-Your-Piksi)
  * [Testing Outdoors](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Testing-Outdoors)
 
 **Good To Know**:
  * [Corrections Over WiFi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Corrections-Over-WiFi)
  * [Xbee](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Xbee)
+
+**Piksi V2 (DISCONTINUED, prefer Piksi Multi!)**
+ * ~~[Piksi V2 Wiki](http://docs.swiftnav.com/wiki/Main_Page)~~
+ * ~~[Hardware Piksi V2](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware-Piksi-V2)~~
 
 
