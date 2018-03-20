@@ -14,11 +14,11 @@ Each parameter name is followed by the name of its section in parenthesis. These
 **Remember to press "Save to Flash" to write the settings to Piksi Flash memory.**
 
 ## Rover: Hardware & Firmware
-  * [**TODO** - Rover Piksi Multi - Firmware  v1.4.1](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi-Firmware-v1.4.10) (27/02/2018)  {<-- LATEST!}
+  * [**TODO** - Rover Piksi Multi - Firmware  v1.4.10](https://github.com/ethz-asl/ethz_piksi_ros/wiki/TODO) (27/02/2018)  {<-- LATEST!}
   * [Rover Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi---Firmware-v1.2.14) (30/11/2017)
   * [Rover Piksi Multi - Firmware  v1.1.27](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi---Firmware-v1.1.27) (20/10/2017)
 
 ## Base Station: Hardware & Firmware
-  * [**TODO** Base Station Piksi Multi - Firmware  v1.4.1](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi-Firmware-v1.4.10) (28/02/2018) {<-- LATEST!}
+  * [**TODO** Base Station Piksi Multi - Firmware  v1.4.10](https://github.com/ethz-asl/ethz_piksi_ros/wiki/TODO) (28/02/2018) {<-- LATEST!}
   * [Base Station Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.2.14) (30/11/2017)
   * [Base Station Piksi Multi - Firmware  v1.1.27](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.1.27) (20/10/2017)
