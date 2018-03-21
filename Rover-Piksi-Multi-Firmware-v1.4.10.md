@@ -1,8 +1,8 @@
-The following configuration assumes you are using **UART 1** to plug Piksi to the on-board PC and an Xbee is attached to **UART 0** of Piksi Multi. 
+You can either load the settings available in `utils/piksi_multi_configrover_firmware_1-4-10.ini` (preferred way) or set them manually by yourself as explained here below. In any case the following configuration assumes you are using **UART 1** to plug Piksi to the on-board PC and an Xbee is attached to **UART 0** of Piksi Multi. 
 
-Remember to adjust baudrate settings in ROS driver!
+In the first case, open Piksi console, navigate to "Setting" tab, press "Import from File" and load the desired file. After that remember to close the console, open it again (selecting 230400 as baud rate), navigate to the tab "Settings" and press "Save to Device"! You can skip the following part.
 
-
+In the second case open Piksi console, navigate to "Setting" tab and set change the following parameters.
 Each parameter "XXX.YYY" is located in the "Settings" tab of Swiftnav console, in section "XXX" and is called "YYY".
 
 The following tables shows only the parameters that are **different** form the default ones, i.e. the ones you need to change!
