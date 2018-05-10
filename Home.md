@@ -18,6 +18,7 @@ We support only Piksi Multi drivers and will **no longer** update the ROS driver
 **Good To Know**:
  * [Corrections Over WiFi](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Corrections-Over-WiFi)
  * [Xbee](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Xbee)
+ * [FAQ](https://github.com/ethz-asl/ethz_piksi_ros/wiki/FAQ)
 
 **Piksi V2 (DISCONTINUED, prefer Piksi Multi!)**
  * ~~[Wiki Piksi V2 ](http://docs.swiftnav.com/wiki/Main_Page)~~
