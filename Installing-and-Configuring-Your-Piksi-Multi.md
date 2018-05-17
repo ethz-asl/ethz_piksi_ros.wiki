@@ -18,7 +18,13 @@ Each parameter name is followed by the name of its section in parenthesis. These
   * [Rover Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi---Firmware-v1.2.14) (30/11/2017)
   * [Rover Piksi Multi - Firmware  v1.1.27](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi---Firmware-v1.1.27) (20/10/2017)
 
+----------------------- Still Under Test (not stable, prefer "Latest" version above) ------------
+  * [Rover Piksi Multi - Firmware  v1.5.12](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Rover-Piksi-Multi-Firmware-v1.5.12) (17/05/2018)  {Under test, use this at your own risk}
+
 ## Base Station: Hardware & Firmware
   * [Base Station Piksi Multi - Firmware  v1.4.10](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi-Firmware-v1.4.10) (28/03/2018) {<-- LATEST!}
   * [Base Station Piksi Multi - Firmware  v1.2.14](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.2.14) (30/11/2017)
   * [Base Station Piksi Multi - Firmware  v1.1.27](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi---Firmware-v1.1.27) (20/10/2017)
+
+----------------------- Still Under Test (not stable, prefer "Latest" version above) ------------
+  * [Base Station Piksi Multi - Firmware  v1.5.12](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Base-Station-Piksi-Multi-Firmware-v1.5.12) (17/05/2018)  {Under test, use this at your own risk}
