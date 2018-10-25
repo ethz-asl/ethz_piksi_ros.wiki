@@ -19,6 +19,7 @@ make
 cd ../../../app
 sudo make
 ```
+## Post-process data
 ### Convert SBP to RINEX 2.1
 ```
 RTKLIB_DIR/app/convbin/gcc/sbp2rinex FILENAME.sbp
