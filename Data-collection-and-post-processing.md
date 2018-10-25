@@ -28,3 +28,8 @@ RTKLIB_DIR/app/convbin/gcc/sbp2rinex FILENAME.sbp
 cd RTKLIB_DIR/app/rnx2rtkp/gcc
 ./rnx2rtkp rover_file.obs rover_file.nav rover_file.sbs base_file.18o -k kinematic.conf -o outfile.pos
 ```
+### Convenience script
+A convenience script to calculate different solutions and compare them on OpenStreetMap is provided in 
+```
+./utils/piksi_rtklib_postp/plot_gps.m
+```
