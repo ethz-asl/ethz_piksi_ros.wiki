@@ -25,4 +25,6 @@ We support only Piksi Multi drivers and will **no longer** update the ROS driver
  * ~~[Hardware Piksi V2](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Hardware-Piksi-V2)~~
  * ~~[Installing and Configuring Piksi V2](https://github.com/ethz-asl/ethz_piksi_ros/wiki/Installing-and-Configuring-Your-Piksi-V2)~~
 
-
+**Post-processing data collected with Piksi Multi using swispos correction data**:
+ * [Swipos](https://www.swipos.ch/MemberPages/RefDataShop/Overview.aspx) (correction data for many base stations in Switzerland)
+ * [Data collection and post-processing]()
