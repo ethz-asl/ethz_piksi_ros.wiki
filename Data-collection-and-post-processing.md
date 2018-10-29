@@ -36,4 +36,4 @@ A convenience script to calculate different solutions and compare them on OpenSt
 ```
 ## Example output
 The following map shows an example result using the above described method. Red shows an online solution of the Piksi Multi, Cyan refers to the kinematic post-processed solution and blue is the solution from an iPhone X.
-![Example output from inside a train.](ethz_piksi_ros/utils/piksi_rtklib_postp/2018-10-29-144317_1930x1033_scrot.png)
+![Example output from inside a train.](https://raw.githubusercontent.com/ethz-asl/ethz_piksi_ros/master/utils/piksi_rtklib_postp/2018-10-29-144317_1930x1033_scrot.png)
