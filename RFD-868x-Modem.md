@@ -1,5 +1,5 @@
 # Point-to-point Corrections via RFD 868x Modem
-This page describes settings up two RFD 868x Modems to send base corrections to the rover.
+This page describes settings up two [RFD 868x modems](http://store.rfdesign.com.au/rfd-868x-modem/) to send base corrections to the rover.
 
 ## Hardware Setup
 Both the base station and the rover require a modem. Connect the serial connector of the modem to each Piksi Multi (both run on 3.3V logic) and power the modems from a sufficient 5V supply. Connect two 868 Mhz antennas to each modem, e.g., [ANT-868-CW-RCS-ND](https://www.digikey.ch/product-detail/de/linx-technologies-inc/ANT-868-CW-RCS/ANT-868-CW-RCS-ND/1942299).
