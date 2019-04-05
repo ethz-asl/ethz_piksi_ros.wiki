@@ -9,7 +9,9 @@
 * Choose `Serial Device: /dev/ttyACM0`
 * Click on `CSV log` and `JSON log`
 ## Get correction data
-[swipos](https://www.swipos.ch/) -> RINEX-Shop -> Start new order -> CORS -> Choose closest basestation -> Choose time (take GPS time = UTC + 19s = CET - 2h + 19s) 
+[swipos](https://www.swipos.ch/) -> RINEX-Shop -> Start new order -> CORS -> Choose closest basestation -> Choose time (take GPS time = UTC + 18s = CET - 2h + 18s) 
+(see https://confluence.qps.nl/qinsy/en/utc-to-gps-time-correction-32245263.html).
+
 
 ## Install RTKLib
 ```shell
