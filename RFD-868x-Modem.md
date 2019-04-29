@@ -17,31 +17,59 @@ Both the base station and the rover require a modem. Connect the serial connecto
 
 ## Minimum Modem Configuration
 We use [RFD900 Tools](http://files.rfdesign.com.au/tools/) to configure the modems. After connecting to the COM device update to the latest [RFD SIK firmware](http://files.rfdesign.com.au/firmware/). Then switch into Terminal mode where you can enter AT commands to configure the modem.
-Type `ATI5` to show all parameters. Use `ATSn=X` where n is the id and X the value to set parameters. This is a minimal working setup which has to be configured on both modems.
+Type `ATI5` to show all parameters. Use `ATSn=X` where n is the id and X the value to set parameters. This is a minimal working setup.
+Rover:
 ```
-SO:FORMAT=35
+S0:FORMAT=35
 S1:SERIAL_SPEED=115
 S2:AIR_SPEED=64
-S3:NETID=20
-S4:TXPOWER=30
+S3:NETID=21
+S4:TXPOWER=0
 S5:ECC=0
 S6:MAVLINK=1
 S7:OPPRESEND=0
-S8:MIN_FREQ=868800
-S9:MAX_FREQ=870000
-S10:NUM_CHANNELS=2
-S11:DUTY_CYCLE=100
+S8:MIN_FREQ=869400
+S9:MAX_FREQ=869650
+S10:NUM_CHANNELS=10
+S11:DUTY_CYCLE=0
 S12:LBT_RSSI=0
 S13:RTSCTS=0
 S14:MAX_WINDOW=131
 S15:ENCRYPTION_LEVEL=0
-S16:GPI1R/CIN=0
+S16:GPI1_1R/CIN=0
 S17:GPO1_1R/COUT=0
 S18:ANT_MODE=0
 S19:GPO1_3STATLED=0
 R0:TARGET_RSSI=255
 R1:HYSTERESIS_RSSI=50
 ```
+
+Base:
+```
+S0:FORMAT=35
+S1:SERIAL_SPEED=115
+S2:AIR_SPEED=64
+S3:NETID=43
+S4:TXPOWER=23
+S5:ECC=0
+S6:MAVLINK=1
+S7:OPPRESEND=0
+S8:MIN_FREQ=869400
+S9:MAX_FREQ=869650
+S10:NUM_CHANNELS=10
+S11:DUTY_CYCLE=10
+S12:LBT_RSSI=0
+S13:RTSCTS=0
+S14:MAX_WINDOW=131
+S15:ENCRYPTION_LEVEL=0
+S16:GPI1_1R/CIN=0
+S17:GPO1_1R/COUT=0
+S18:ANT_MODE=0
+S19:GPO1_3STATLED=0
+R0:TARGET_RSSI=255
+R1:HYSTERESIS_RSSI=50
+```
+
 After setting desired parameters use `AT&W` to save them to EEPROM and `ATZ` to reboot the device. See the [RFD peer-to-peer manual](http://files.rfdesign.com.au/Files/documents/RFD900x%20Peer-to-peer%20User%20Manual.pdf) to see which parameters need to be matching in order to link. See these [advanced setting informations](http://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html) to tune the link based on your application.
 
 A successful link should show immediately with a steady green LED on both modems.
