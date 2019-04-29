@@ -18,6 +18,7 @@ Both the base station and the rover require a modem. Connect the serial connecto
 ## Minimum Modem Configuration
 We use [RFD900 Tools](http://files.rfdesign.com.au/tools/) to configure the modems. After connecting to the COM device update to the latest [RFD SIK firmware](http://files.rfdesign.com.au/firmware/). Then switch into Terminal mode where you can enter AT commands to configure the modem.
 Type `ATI5` to show all parameters. Use `ATSn=X` where n is the id and X the value to set parameters. This is a minimal working setup.
+
 Rover:
 ```
 S0:FORMAT=35
