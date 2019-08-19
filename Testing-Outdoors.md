@@ -55,5 +55,5 @@ roslaunch piksi_multi_rtk_ros piksi_multi_rover.launch
 You can use rqt_gps_rtk_plugin (on your PC, not onboard the rover!) to check the status of your fix (remember to set `ROS_MASTER_URI` and `ROS_IP` on your PC, or to use node manager).
 
 ```
-roslaunch piksi_multi_rtk_ros gui.launch
+roslaunch rqt_gps_rtk_plugin gui.launch
 ```
