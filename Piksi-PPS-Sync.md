@@ -21,6 +21,13 @@ On the host machine we install a [custom PPS driver](https://github.com/ethz-asl
 
 **NOTE:** On an ARM host computer you can easily [configure the default PPS-GPIO module](http://www.catb.org/gpsd/gpsd-time-service-howto.html) to readout the PPS signal.  
 
+## Upboard Status Indication
+
+[One-liner](https://github.com/ethz-asl/ethz_piksi_ros/issues/93) that turns on green LED on UP board if clock error is below 999ns. 
+```
+while true; do var=$(chronyc sources -v | grep PPS0 | sed 's/.*+\/- \(.*\)ns/\1/'); var_low=0; var_high=999; if [ $var -gt $var_low -a $var -lt $var_high ]; then echo 1 > /sys/class/leds/upboard\:green\:/brightness; else echo 0 > /sys/class/leds/upboard\:green\:/brightness; fi; sleep 1; done
+```
+
 # Results
 We validate synchronization of the host against the GPS clock using `chronyd sources -v`. After some convergence time one can observe nanoseconds offset between the PPS and the host clock.
 
