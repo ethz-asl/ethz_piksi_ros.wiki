@@ -51,9 +51,9 @@ R1:HYSTERESIS_RSSI=5
 
 Base:
 ```
-S0:FORMAT=41
+S0:FORMAT=42
 S1:SERIAL_SPEED=115
-S2:AIR_SPEED=64
+S2:AIR_SPEED=200
 S3:NETID=21
 S4:TXPOWER=26
 S5:ECC=0
@@ -61,7 +61,7 @@ S6:MAVLINK=1
 S7:OPPRESEND=0
 S8:MIN_FREQ=869400
 S9:MAX_FREQ=869650
-S10:NUM_CHANNELS=10
+S10:NUM_CHANNELS=1
 S11:DUTY_CYCLE=10
 S12:LBT_RSSI=0
 S13:RTSCTS=0
@@ -69,14 +69,14 @@ S14:MAX_WINDOW=131
 S15:ENCRYPTION_LEVEL=0
 S16:GPI1_1R/CIN=0
 S17:GPO1_1R/COUT=0
-S18:GPO1_3SBUSIN=0
-S19:GPO1_3SBUSOUT=0
+S18:GPO1_1SBUSIN=0
+S19:GPO1_1SBUSOUT=0
 S20:ANT_MODE=0
 S21:GPO1_3STATLED=0
 S22:GPO1_0TXEN485=0
 S23:RATE/FREQBAND=0
-R0:TARGET_RSSI=0
-R1:HYSTERESIS_RSSI=5
+R0:TARGET_RSSI_dBm=0
+R1:HYSTERESIS_RSSI_dBm=5
 ```
 
 After setting desired parameters use `AT&W` to save them to EEPROM and `ATZ` to reboot the device. See the [RFD peer-to-peer manual](http://files.rfdesign.com.au/Files/documents/RFD900x%20Peer-to-peer%20User%20Manual.pdf) to see which parameters need to be matching in order to link. See these [advanced setting informations](http://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html) to tune the link based on your application.
