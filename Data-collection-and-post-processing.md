@@ -82,7 +82,7 @@ There are a few script in the repositories utils folder, which can help to obtai
 - Create PPK solution, KML files for visualization and option to add solution to ROSbag _(in development)_:
   - ```./utils/piksi_rtklib_postp/sbp2pos.sh```
 
-- Convets Positions from PPK solution to desired reference frame and adds them to ROSbag _(in development)_:
+- Converts positions from PPK solution to desired reference frame and adds them to ROSbag _(in development)_:
   - ```./utils/piksi_rtklib_postp/pos2bag.py```
 
 
