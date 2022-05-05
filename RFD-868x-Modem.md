@@ -97,6 +97,20 @@ A successful link should show immediately with a steady green LED on both modems
 
 **Note:** Depending on your country you **need** to change the transmission power and duty cycle. Using the maximum setting can be illegal!
 
+## Testing
+One easy way to test is to connect both base modem and rover modem to your computer with FTDI 3.3V USB cables. 
+Then you can chat between the modems.
+E.g. let's assume the base is connected to `/dev/ttyUSB0`.
+Write the current time to the serial device once per second.
+```
+stty 115200 -F /dev/ttyUSB0
+while :; do date +%s ; sleep 1 ; done > /dev/ttyUSB0
+```
+Then on the receiving rover modem read the time.
+```
+screen /dev/ttyUSB1 115200
+```
+
 ## Troubleshooting
 If everything is connected and configured the base station should send corrections with 1Hz to the rover. The rover Piksi Multi should have a red LED blinking. If it's not blinking
 
