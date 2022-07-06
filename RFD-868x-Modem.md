@@ -97,6 +97,13 @@ A successful link should show immediately with a steady green LED on both modems
 
 **Note:** Depending on your country you **need** to change the transmission power and duty cycle. Using the maximum setting can be illegal!
 
+## Linux
+Connect to the factory modem with 
+```
+picocom /dev/ttyUSB0 --baud 57600 --flow n --parity n --databits 8 --stopbits 1
+```
+Then type `+++` to enter AT command mode.
+
 ## Testing
 One easy way to test is to connect both base modem and rover modem to your computer with FTDI 3.3V USB cables. 
 Then you can chat between the modems.
